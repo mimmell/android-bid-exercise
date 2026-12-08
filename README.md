@@ -12,12 +12,16 @@ Purple Wave runs online auctions for used equipment: tractors, trucks, construct
 
 - **Spend no more than 3 hours.** You won't finish everything, and that's intentional. We're interested in what you choose to do and why.
 - **Use AI.** Claude Code is preferred, but any tool is fine. We expect you to use it, and we'll look at how you did.
-- **Nobody is available for questions.** Where something is unclear, decide, and write down the assumption. The one exception: if you can't get the project to build or run, email Michael and we'll sort it out without counting the time.
+- **Nobody is available for questions.** Where something is unclear, decide, and write down the assumption. The one exception: if you can't get the project to build or run, reply to the email that sent you this exercise and we'll sort it out without counting the time.
 - You can add libraries. The app must still build with `./gradlew assembleDebug` and run on an emulator against the mock server.
+
+## Getting started
+
+On GitHub, click **Use this template → Create a new repository** and set it to **Private**. Please don't fork: forks of this repo are public, so other candidates could see your work. Clone your new repository and work there.
 
 ## What to send back
 
-1. **This repo, committed as you go.** Please don't squash; we want to see how the work progressed.
+1. **Your repository, committed as you go.** Please don't squash; we want to see how the work progressed.
 2. **`DECISIONS.md`** in the repo root, covering:
    - the assumptions you made
    - what you prioritized and why
@@ -27,7 +31,7 @@ Purple Wave runs online auctions for used equipment: tractors, trucks, construct
 3. **Your AI session transcripts or prompt history** (for Claude Code, export or copy the session; for other tools, whatever they let you save). Put them in a `transcripts/` folder.
 4. **Tests for the code you wrote.** `./gradlew test` should pass.
 
-Return it within 3 business days, either as a private GitHub repo shared with `mimmell` or as a zip that includes the `.git` folder.
+Return it within 3 business days by adding `mimmell` as a collaborator on your private repository (Settings → Collaborators), then replying to the email that sent you this exercise. If you can't use GitHub, a zip that includes the `.git` folder works too.
 
 After you submit, we'll have a session to walk through your work and make a change to it together.
 
